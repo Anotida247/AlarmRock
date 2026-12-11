@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="title">
+  <title id="title">Premium car available for hire</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f5ede4"/>
+      <stop offset="1" stop-color="#e1e9e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="620" fill="url(#bg)"/>
+  <circle cx="650" cy="115" r="72" fill="#ff715b" opacity=".14"/>
+  <path d="M0 500c180-70 330-20 470-55 150-38 240-23 330 12v163H0z" fill="#172238" opacity=".08"/>
+  <g transform="translate(55 170)">
+    <ellipse cx="350" cy="330" rx="310" ry="32" fill="#172238" opacity=".18"/>
+    <path d="M118 248c18-54 47-96 92-126l88-58c49-32 130-31 179 2l116 78c39 26 71 60 86 104l15 44H86z" fill="#ff715b"/>
+    <path d="M268 71l61-30c37-18 91-13 124 15l85 66H225z" fill="#293b50"/>
+    <path d="M287 72l50-24c34-16 77-10 104 12l68 58H258z" fill="#9bb0ba"/>
+    <path d="M438 73l84 63H430z" fill="#839da9"/>
+    <path d="M118 248h562l15 44H86z" fill="#ed604d"/>
+    <rect x="106" y="270" width="578" height="58" rx="29" fill="#f47c61"/>
+    <circle cx="230" cy="318" r="62" fill="#172238"/>
+    <circle cx="230" cy="318" r="36" fill="#dbe0dd"/>
+    <circle cx="590" cy="318" r="62" fill="#172238"/>
+    <circle cx="590" cy="318" r="36" fill="#dbe0dd"/>
+    <rect x="92" y="236" width="88" height="28" rx="14" fill="#fff1c7"/>
+    <rect x="628" y="236" width="58" height="28" rx="14" fill="#fff"/>
+  </g>
+</svg>

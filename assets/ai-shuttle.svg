@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Modern airport shuttle</title>
+  <desc id="desc">A premium shuttle driving beneath a warm sunset sky</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b9cdd1"/>
+      <stop offset=".58" stop-color="#f4dfbd"/>
+      <stop offset="1" stop-color="#f47c61"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#172238"/>
+      <stop offset=".5" stop-color="#34445a"/>
+      <stop offset="1" stop-color="#172238"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="900" cy="175" r="92" fill="#ffd99a" opacity=".92"/>
+  <path d="M0 420C170 375 280 430 430 390c170-45 310-95 770-20v430H0z" fill="#71806f"/>
+  <path d="M0 505c240-60 400-10 600-55 200-45 410-60 600 5v345H0z" fill="#506052"/>
+  <path d="M0 655c290-80 510-45 700-25 190 20 330-20 500-55v225H0z" fill="url(#road)"/>
+  <g fill="#e8ebdf" opacity=".9">
+    <rect x="70" y="490" width="5" height="90"/>
+    <rect x="260" y="465" width="5" height="105"/>
+    <rect x="1040" y="470" width="5" height="95"/>
+  </g>
+  <g transform="translate(170 405)">
+    <ellipse cx="430" cy="258" rx="390" ry="32" fill="#111827" opacity=".28"/>
+    <path d="M70 170c15-55 55-88 120-105l190-50c78-20 174-7 238 31l112 68c53 32 83 74 88 126H45c-2-27 7-50 25-70z" fill="#fafafa"/>
+    <path d="M238 64l205-48c68-16 136-4 189 28l79 48H238z" fill="#26394d"/>
+    <path d="M280 65l-10 100h-95l42-87c12-25 31-28 63-13z" fill="#93aeba"/>
+    <path d="M310 60l198-43c48-10 101-4 142 18l-18 130H300z" fill="#9bb3bb"/>
+    <path d="M610 51l88 54 89 54H632z" fill="#90aeb8"/>
+    <rect x="70" y="150" width="752" height="114" rx="42" fill="#f9f8f2"/>
+    <rect x="45" y="220" width="790" height="60" rx="24" fill="#f47c61"/>
+    <rect x="560" y="106" width="18" height="125" fill="#d9dfd9"/>
+    <rect x="770" y="175" width="64" height="28" rx="14" fill="#ffd598"/>
+    <g fill="#172238">
+      <circle cx="208" cy="278" r="70"/>
+      <circle cx="705" cy="278" r="70"/>
+    </g>
+    <g fill="#cbd1d1">
+      <circle cx="208" cy="278" r="42"/>
+      <circle cx="705" cy="278" r="42"/>
+    </g>
+    <text x="380" y="204" fill="#ff715b" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="8">ALARM ROCK</text>
+  </g>
+  <g fill="#fff" opacity=".7">
+    <rect x="170" y="700" width="110" height="12"/>
+    <rect x="350" y="700" width="110" height="12"/>
+    <rect x="530" y="700" width="110" height="12"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="title">
+  <title id="title">Creative graphic design workspace</title>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#252f48"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="620" rx="24" fill="url(#canvas)"/>
+  <g opacity=".25" stroke="#fff">
+    <path d="M90 70h620M90 145h620M90 220h620M90 295h620M90 370h620M90 445h620M90 520h620"/>
+    <path d="M120 40v540M220 40v540M320 40v540M420 40v540M520 40v540M620 40v540M720 40v540"/>
+  </g>
+  <circle cx="400" cy="300" r="200" fill="#ff715b"/>
+  <circle cx="400" cy="300" r="138" fill="#ffd095"/>
+  <path d="M400 142l34 93 99-20-65 78 65 78-99-20-34 93-34-93-99 20 65-78-65-78 99 20z" fill="#172238"/>
+  <rect x="260" y="470" width="280" height="74" rx="37" fill="#fff"/>
+  <text x="400" y="516" fill="#172238" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="7">AR DESIGN</text>
+  <g fill="#fff">
+    <circle cx="104" cy="94" r="12"/>
+    <circle cx="700" cy="94" r="12"/>
+    <circle cx="104" cy="530" r="12"/>
+  </g>
+</svg>
