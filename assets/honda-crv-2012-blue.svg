@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+<title id="title">Blue 2012 Honda CR-V</title><desc id="desc">Side view illustration of a blue compact SUV</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bdd6e7"/><stop offset=".65" stop-color="#edf3f4"/><stop offset=".66" stop-color="#69706b"/><stop offset="1" stop-color="#242b2c"/></linearGradient><linearGradient id="blue" x2="0" y2="1"><stop stop-color="#6ea6c9"/><stop offset=".45" stop-color="#2d719a"/><stop offset="1" stop-color="#174c70"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<rect width="960" height="620" fill="url(#sky)"/><ellipse cx="490" cy="521" rx="390" ry="24" fill="#111" opacity=".28" filter="url(#shadow)"/>
+<path d="M130 430c12-70 28-121 68-145l142-51 270-6 122 83 93 47 50 90-21 55H148z" fill="url(#blue)" stroke="#15364b" stroke-width="7"/>
+<path d="M286 293l70-39 229-4 84 56-383 5z" fill="#b9d1dc" stroke="#15364b" stroke-width="7"/><path d="M466 251v62M602 247l67 66" fill="none" stroke="#15364b" stroke-width="8"/>
+<path d="M130 430h695l-9 73H148z" fill="#1d648b" stroke="#15364b" stroke-width="7"/>
+<path d="M128 430l-23 13 12 60h31zM805 349l46 29 25 50-69-4z" fill="#d9edf4" stroke="#15364b" stroke-width="6"/>
+<rect x="762" y="360" width="92" height="30" rx="7" fill="#d7eef5" stroke="#15364b" stroke-width="5"/>
+<g fill="#151c20" stroke="#56606a" stroke-width="10"><circle cx="292" cy="500" r="75"/><circle cx="674" cy="500" r="75"/></g><g fill="#cfd6d7"><circle cx="292" cy="500" r="42"/><circle cx="674" cy="500" r="42"/></g>
+<g fill="#eef4f3"><circle cx="292" cy="500" r="13"/><circle cx="674" cy="500" r="13"/></g>
+<path d="M215 389h80M480 389h84" stroke="#15364b" stroke-width="5"/><path d="M140 445h678" stroke="#86bad5" stroke-width="4" opacity=".7"/>
+<text x="58" y="82" fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700">ALARM ROCK</text><text x="58" y="112" fill="#fff" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">2012 HONDA CR-V · BLUE</text>
+</svg>
